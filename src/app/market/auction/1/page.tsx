@@ -1,0 +1,1 @@
+export default function Auction() { return <div className="p-20 text-white bg-black min-h-screen text-center"><h1 className="text-4xl font-black mb-4">Live Auction</h1><a href="/" className="text-[#adff2f] underline">Back to Home</a></div>; }
